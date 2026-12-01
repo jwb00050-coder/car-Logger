@@ -1,0 +1,23 @@
+<Window x:Class="Car_logger.MakeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Make Logger" Height="260" Width="650"
+        WindowStartupLocation="CenterOwner">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition />
+            <ColumnDefinition />
+            <ColumnDefinition />
+        </Grid.ColumnDefinitions>
+
+        <Button Grid.Column="0" Width="96" Height="48" Content="Toyota"
+                HorizontalAlignment="Center" VerticalAlignment="Center"
+                Click="ToyotaButton_Click" />
+        <Button Grid.Column="1" Width="96" Height="48" Content="Ford"
+                HorizontalAlignment="Center" VerticalAlignment="Center"
+                Click="FordButton_Click" />
+        <Button Grid.Column="2" Width="96" Height="48" Content="Honda"
+                HorizontalAlignment="Center" VerticalAlignment="Center"
+                Click="HondaButton_Click" />
+    </Grid>
+</Window>
